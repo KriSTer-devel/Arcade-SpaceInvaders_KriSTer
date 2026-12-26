@@ -1,0 +1,15 @@
+# KV260 Drop-In MiSTer Core Manifest: Spaceinvaders
+id=spaceinvaders
+name=Spaceinvaders (MiSTer KV260)
+category=Arcade
+description=Upstream MiSTer-devel Spaceinvaders core ported to AMD Kria KV260 (URAM288 0-BRAM kit)
+bitstream=/lib/firmware/mister-spaceinvaders/mister_spaceinvaders_kv260.bit.bin
+dtbo=/lib/firmware/mister-spaceinvaders/mister_spaceinvaders_kv260.dtbo
+overlay=mister-spaceinvaders
+launcher=/usr/local/bin/kv260-hps-daemon
+args=--base 0x80000000 --core spaceinvaders
+hps_daemon=1
+hps_base=0x80000000
+config_section=spaceinvaders
+nvram_dir=/media/fat/config/nvram/spaceinvaders
+enabled=1
